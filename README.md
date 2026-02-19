@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm JOE MAINA
 
-<!--
-**sleepyhallow254/sleepyhallow254** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- I'm currently learning computer science and building my skills in software development.
+- I'm interested in coding, building website ,and developing real-world software solutions.
+- I'm looking to collaborate on coding projects and learn together.
 
-Here are some ideas to get you started:
+## Skills I'm Building
+- Git and GitHub
+- python
+- HTML
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+- MySoftwareProject(link) — short description
+
+## How to Reach Me
+- Email: mr.cautious17b@gmail.com
+- LinkedIn: https://linkedin.com/in/sleepyhallow254
